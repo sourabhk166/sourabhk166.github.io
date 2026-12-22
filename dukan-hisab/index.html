@@ -2,158 +2,218 @@
 <html lang="hi-Latn">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bikri Book: Dukan Hisab Kitab – roz ki bikri aur profit ka free app</title>
-<meta name="description" content="Bikri Book: dukan ki roz ki bikri likhne ka free app. Cash aur UPI alag, kharid, hafte-mahine-saal ka profit, Diwali vs pichhli Diwali, bazaar ke din, mahine ki PDF. Udhaar app nahi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bikri Book: dukan ka roz ka hisab</title>
+<meta name="description" content="Raat ko dukan band karte waqt aaj ki bikri likhiye, Cash aur UPI alag. Bikri Book hafte, mahine aur saal ka profit khud jod deta hai, aur Diwali ko pichhli Diwali se milata hai.">
 <link rel="canonical" href="https://sourabhk166.github.io/dukan-hisab/">
 <link rel="icon" href="img/icon-192.png">
 <meta name="theme-color" content="#0F6B3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bikri Book: Dukan Hisab Kitab">
-<meta property="og:description" content="Roz ki bikri likhein, munafa apne aap. Free app, udhaar nahi.">
+<meta property="og:description" content="Aap bas bikri likhiye, baaki hisab-kitab app kar dega.">
 <meta property="og:image" content="https://sourabhk166.github.io/dukan-hisab/img/og.jpg">
 <meta property="og:url" content="https://sourabhk166.github.io/dukan-hisab/">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Bikri Book: Dukan Hisab Kitab","operatingSystem":"Android","applicationCategory":"BusinessApplication","inLanguage":["hi","en"],"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"url":"https://play.google.com/store/apps/details?id=com.jhatpatapps.dukanhisab","publisher":{"@type":"Organization","name":"Jhatpat Apps"}}
 </script>
 <style>
-  :root { --green: #0F6B3E; --ink: #1c1b18; --ink2: #5a574f; --cream: #F4F2EE; --card: #ffffff; --gold: #FFD27A; --line: #e4e0d8; color-scheme: light; }
+  :root {
+    --green: #0F6B3E;
+    --gold: #FFD27A;
+    --paper: #F6F1E6;
+    --white: #FFFFFF;
+    --ink: #1E1C18;
+    --ink-2: #5B5649;
+    --line: #E4DDCF;
+    --rule: rgba(45, 95, 160, .11);
+    --margin: rgba(208, 70, 70, .40);
+    --on-green: #FFF8EA;
+    --on-green-2: #CFE6D7;
+    color-scheme: light;
+  }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; }
+  body { margin: 0; font-family: "Poppins", system-ui, "Segoe UI", Roboto, "Noto Sans", sans-serif; font-size: 17px; line-height: 1.65; color: var(--ink); background: var(--paper); }
   a { color: var(--green); }
-  .wrap { max-width: 1040px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+  img { max-width: 100%; }
+  .wrap { max-width: 1060px; margin-inline: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
 
-  .hero { background: linear-gradient(160deg, #0F6B3E 0%, #138a4f 60%, #0d5e37 100%); color: #FFF6E6; padding-block: 48px 0; overflow: hidden; }
-  .hero .wrap { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: end; }
-  .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; margin-bottom: 28px; }
-  .brand img { width: 44px; height: 44px; border-radius: 12px; }
-  .hero h1 { font-size: clamp(34px, 5.4vw, 54px); line-height: 1.12; margin: 0 0 14px; text-wrap: balance; }
-  .hero h1 em { font-style: normal; color: var(--gold); }
-  .hero .sub { font-size: clamp(17px, 2.1vw, 20px); color: #e9f3ec; margin: 0 0 26px; max-width: 34em; }
-  .play { display: inline-flex; align-items: center; gap: 10px; background: #fff; color: var(--green); text-decoration: none; padding: 14px 26px; border-radius: 999px; font-weight: 700; font-size: 17px; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
-  .play svg { width: 22px; height: 22px; }
-  .facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 22px 0 48px; padding: 0; list-style: none; color: #d6eadd; font-size: 15px; }
-  .facts li::before { content: "✓ "; color: var(--gold); font-weight: 700; }
-  .phone { justify-self: center; width: min(300px, 80vw); background: #111; border-radius: 40px 40px 0 0; padding: 12px 12px 0; box-shadow: 0 -10px 40px rgba(0,0,0,.25); }
-  .phone img { display: block; width: 100%; height: auto; border-radius: 30px 30px 0 0; }
+  /* Top: green, with the same toran as the Play screenshots */
+  .hero { position: relative; overflow: hidden; background: var(--green); color: var(--on-green); padding-top: 84px; }
+  .toran { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: clamp(760px, 100%, 1200px); height: auto; pointer-events: none; }
+  .hero-grid { display: grid; gap: 36px; }
+  .brand { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; font-weight: 600; font-size: 18px; }
+  .brand img { width: 40px; height: 40px; border-radius: 10px; }
+  h1 { font-size: clamp(31px, 7.4vw, 52px); line-height: 1.16; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 16px; text-wrap: balance; }
+  h1 em { font-style: normal; color: var(--gold); }
+  .nw { white-space: nowrap; }
+  .sub { font-size: clamp(17px, 2.2vw, 20px); color: var(--on-green-2); margin: 0 0 26px; max-width: 30em; }
+  .play { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; background: var(--white); color: var(--green); font-weight: 600; font-size: 17px; text-decoration: none; box-shadow: 0 8px 20px rgba(0, 0, 0, .18); }
+  .play svg { width: 20px; height: 20px; flex: none; }
+  .note { margin: 12px 0 0; font-size: 15px; color: var(--on-green-2); }
+  .hero-phone { display: flex; justify-content: center; }
+  .peek { width: min(280px, 74vw); height: 380px; overflow: hidden; padding: 10px 10px 0; border-radius: 40px 40px 0 0; background: #121212; box-shadow: 0 -10px 40px rgba(0, 0, 0, .28); }
+  .peek img { display: block; width: 100%; height: auto; border-radius: 30px 30px 0 0; }
 
-  section { padding-block: 56px 8px; }
-  h2 { font-size: clamp(24px, 3.2vw, 32px); line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
-  .lead { color: var(--ink2); margin: 0 0 26px; max-width: 40em; }
+  /* Bands */
+  .band { position: relative; padding-block: 64px; }
+  .ruled { background-color: var(--paper); background-image: repeating-linear-gradient(to bottom, transparent 0 33px, var(--rule) 33px 34px); }
+  .ruled::before { content: ""; position: absolute; top: 0; bottom: 0; left: max(9px, calc(50% - 570px)); width: 2px; background: var(--margin); }
+  .white { background: var(--white); }
+  .green { background: var(--green); color: var(--on-green); }
+  .split { display: grid; gap: 40px; align-items: center; }
+  .copy { min-width: 0; }
+  h2 { font-size: clamp(26px, 5.4vw, 38px); line-height: 1.2; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 16px; text-wrap: balance; }
+  .copy p { margin: 0 0 14px; max-width: 31em; color: var(--ink-2); }
+  .green .copy p { color: var(--on-green-2); }
+  figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  figcaption { font-size: 13px; color: var(--ink-2); text-align: center; }
+  .phone { width: min(270px, 72vw); padding: 9px; border-radius: 38px; background: #121212; box-shadow: 0 18px 40px rgba(20, 40, 30, .18); }
+  .phone img { display: block; width: 100%; height: auto; border-radius: 29px; }
+  .cards { display: grid; gap: 16px; width: min(400px, 100%); justify-self: center; }
+  .cards img { display: block; width: 100%; height: auto; border-radius: 18px; background: var(--white); box-shadow: 0 14px 34px rgba(0, 0, 0, .24); }
 
-  .shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 18px; -webkit-overflow-scrolling: touch; }
-  .shots img { flex: 0 0 auto; width: 216px; height: 384px; border-radius: 16px; scroll-snap-align: start; box-shadow: 0 4px 14px rgba(0,0,0,.12); background: var(--green); }
+  /* Questions */
+  .qa { display: grid; gap: 0 48px; margin-top: 8px; }
+  .qa div { border-top: 1px solid var(--line); padding-block: 16px; }
+  .qa h3 { font-size: 18px; line-height: 1.4; font-weight: 600; margin: 0 0 4px; }
+  .qa p { margin: 0; color: var(--ink-2); }
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 18px 16px; min-width: 0; }
-  .card b { display: block; font-size: 17px; margin-bottom: 4px; }
-  .card p { margin: 0; color: var(--ink2); font-size: 15px; }
-  .card .k { display: inline-block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--green); font-weight: 700; margin-bottom: 6px; }
+  .closing { text-align: center; }
+  .closing p { margin: 0 0 24px; color: var(--on-green-2); }
 
-  .not { margin-top: 18px; background: #fff7e3; border: 1px solid #f1dfb0; border-radius: 14px; padding: 12px 16px; color: #5b4a1c; font-size: 15px; }
-
-  details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; }
-  summary { font-weight: 650; cursor: pointer; font-size: 17px; }
-  details p { margin: 8px 0 2px; color: var(--ink2); }
-
-  .cta { margin: 56px 0 0; background: var(--green); color: #FFF6E6; border-radius: 24px; padding: 32px 24px; text-align: center; }
-  .cta h2 { color: #FFF6E6; }
-  .cta p { color: #d6eadd; margin: 0 0 20px; }
-  footer { padding-block: 36px 48px; color: var(--ink2); font-size: 14px; }
+  .english { padding-block: 40px 8px; }
+  .english p { margin: 0; max-width: 46em; font-size: 15px; color: var(--ink-2); }
+  footer { padding-block: 20px 48px; font-size: 14px; color: var(--ink-2); }
   footer p { margin: 4px 0; }
 
-  @media (max-width: 760px) {
-    .hero { padding-block: 32px 0; }
-    .hero .wrap { grid-template-columns: 1fr; gap: 8px; }
-    .facts { margin-bottom: 28px; }
-    .shots img { width: 180px; height: 320px; }
+  @media (min-width: 880px) {
+    body { font-size: 18px; }
+    .hero { padding-top: 120px; }
+    .hero-grid { grid-template-columns: 1.1fr .9fr; align-items: end; gap: 48px; }
+    .hero-text { align-self: center; padding-bottom: 64px; }
+    .peek { height: 460px; }
+    .band { padding-block: 88px; }
+    .split { grid-template-columns: 1.05fr .95fr; gap: 56px; }
+    .rev .copy { order: 2; }
+    .qa { grid-template-columns: 1fr 1fr; }
   }
 </style>
 </head>
 <body>
 
 <header class="hero">
-  <div class="wrap">
-    <div>
-      <div class="brand"><img src="img/icon-192.png" alt="" width="44" height="44">Bikri Book</div>
-      <h1>Dukan ka <em>roz ka hisab</em>, ab phone mein</h1>
-      <p class="sub">Raat ko 1 minute mein aaj ki bikri likhiye, Cash aur UPI alag-alag. Hafte, mahine aur saal ka munafa apne aap dikhega.</p>
+  <svg class="toran" viewBox="0 0 1080 110" aria-hidden="true"><path d="M-20 19 Q540 90 1100 19" stroke="#C9A66B" stroke-width="3" fill="none" opacity=".7"/><path d="M10 22L54 27L32 79Z" fill="#F4A21C"/><path d="M76 29L120 33L98 85Z" fill="#E0457B"/><path d="M142 35L186 39L164 91Z" fill="#FFE7A8"/><path d="M208 40L252 43L230 96Z" fill="#3A7BD5"/><path d="M274 45L318 47L296 100Z" fill="#F26B3A"/><path d="M340 48L384 49L362 103Z" fill="#F4A21C"/><path d="M406 50L450 51L428 105Z" fill="#E0457B"/><path d="M472 52L516 52L494 106Z" fill="#FFE7A8"/><path d="M538 52L582 52L560 106Z" fill="#3A7BD5"/><path d="M604 52L648 51L626 105Z" fill="#F26B3A"/><path d="M670 50L714 49L692 104Z" fill="#F4A21C"/><path d="M736 48L780 46L758 101Z" fill="#E0457B"/><path d="M802 45L846 42L824 97Z" fill="#FFE7A8"/><path d="M868 41L912 37L890 93Z" fill="#3A7BD5"/><path d="M934 36L978 32L956 88Z" fill="#F26B3A"/><path d="M1000 30L1044 25L1022 81Z" fill="#F4A21C"/><path d="M1066 23L1110 18L1088 74Z" fill="#E0457B"/></svg>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="brand"><img src="img/icon-192.png" alt="" width="40" height="40">Bikri Book</p>
+      <h1>Aap bas <em>bikri</em> likhiye, baaki <span class="nw">hisab-kitab</span> app kar dega</h1>
+      <p class="sub">Ye aapka roz wala register hai, bas phone mein. Bikri likhte jaiye, hafte, mahine aur saal ka jod apne aap banta rahega.</p>
       <a class="play" href="https://play.google.com/store/apps/details?id=com.jhatpatapps.dukanhisab&amp;utm_source=website&amp;utm_campaign=home">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0F6B3E" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-9.2c.4-.3.4-.9 0-1.2L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>
-        Google Play se free download
+        Play Store se download kijiye
       </a>
-      <ul class="facts">
-        <li>Free</li><li>Hindi, Hinglish, English</li><li>Bina internet bhi chalta hai</li><li>Hisab aapke Google account mein</li>
-      </ul>
+      <p class="note">Paise nahi lagte. Hindi aur English mein bhi chalta hai.</p>
     </div>
-    <div class="phone"><img src="img/hero-home.webp" alt="Bikri Book ka Aaj screen: aaj ki bikri ₹10,460, mahine ka profit" width="432" height="866"></div>
+    <div class="hero-phone">
+      <div class="peek"><img src="img/screen-home.webp" alt="Bikri Book ka Aaj screen: aaj ki bikri ₹10,460, Cash ₹5,840 aur UPI ₹4,620" width="540" height="1082"></div>
+    </div>
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
-  <section>
-    <h2>App andar se kaisa dikhta hai</h2>
-    <p class="lead">Ye ek dukan ke 15 mahine ke hisab ke saath app ki asli screens hain. Side mein scroll karke dekhiye.</p>
-    <div class="shots">
-      <img src="img/shot-1.webp" alt="Dukan ka roz ka hisab" width="540" height="960" loading="lazy">
-      <img src="img/shot-2.webp" alt="1 minute mein bikri likhein" width="540" height="960" loading="lazy">
-      <img src="img/shot-3.webp" alt="Munafa apne aap dekhein" width="540" height="960" loading="lazy">
-      <img src="img/shot-4.webp" alt="Pichhli Diwali se milaan" width="540" height="960" loading="lazy">
-      <img src="img/shot-5.webp" alt="Bazaar ke din ki bikri alag" width="540" height="960" loading="lazy">
-      <img src="img/shot-6.webp" alt="Mahine ki PDF, WhatsApp par" width="540" height="960" loading="lazy">
-      <img src="img/shot-7.webp" alt="Phone kho jaye, hisab nahi" width="540" height="960" loading="lazy">
-      <img src="img/shot-8.webp" alt="Purana hisab bhi jodein" width="540" height="960" loading="lazy">
+  <section class="band ruled">
+    <div class="wrap split">
+      <div class="copy">
+        <h2>Galla gin liya? Ab bas do number likhne hain.</h2>
+        <p>Cash mein kitna aaya aur UPI mein kitna. Jod app khud laga deta hai. Aaj maal aaya ho to kharid bhi daal dijiye, supplier ke naam ke saath.</p>
+        <p>Kisi din likhna bhool gaye to aapke chune hue time par ek chhota sa reminder aata hai. Bikri likh di ho to nahi aata.</p>
+      </div>
+      <figure>
+        <div class="phone"><img src="img/screen-keypad.webp" alt="Bikri likhne ka screen: bada keypad, Cash aur UPI alag" width="540" height="1082" loading="lazy"></div>
+        <figcaption>Screens par namune ki dukan ka hisab hai.</figcaption>
+      </figure>
     </div>
   </section>
 
-  <section>
-    <h2>Kya kar sakte hain</h2>
-    <p class="lead">Kirana, kapde, medical, mobile, hardware, kisi bhi chhoti dukan ke liye.</p>
-    <div class="grid">
-      <div class="card"><span class="k">Roz</span><b>Ek number, bas</b><p>Bada keypad. Cash aur UPI alag-alag, jod apne aap.</p></div>
-      <div class="card"><span class="k">Kharid</span><b>Wholesale ka maal</b><p>Kis se kitna liya, naam ke saath. Agli baar naam ek tap mein.</p></div>
-      <div class="card"><span class="k">Profit</span><b>Hafta, mahina, saal</b><p>Bikri, kharid aur profit ka jod, roz ki average aur sabse achha din.</p></div>
-      <div class="card"><span class="k">Tyohaar</span><b>Is Diwali vs pichhli Diwali</b><p>Har tyohaar ki bikri pichhle saal se milaan. Aapke rajya ke tyohaar bhi.</p></div>
-      <div class="card"><span class="k">Bazaar</span><b>Bazaar ke din alag</b><p>Bazaar wale din aur baaki din ki average bikri, kitna zyada bikta hai.</p></div>
-      <div class="card"><span class="k">Khaas din</span><b>Baarish, shaadi, dukan band</b><p>Calendar par nishaan. Baad mein yaad rahe ki bikri kam ya zyada kyun thi.</p></div>
-      <div class="card"><span class="k">PDF</span><b>Mahine ka hisab</b><p>Ek tap mein PDF, WhatsApp par ghar walon ya CA ko. Excel file bhi.</p></div>
-      <div class="card"><span class="k">Purana</span><b>Register ya Excel se</b><p>Pichhle din ek-ek karke bhariye, ya Excel/CSV sheet se ek saath.</p></div>
-      <div class="card"><span class="k">Yaad</span><b>Shaam ka reminder</b><p>Bikri na likhi ho to aapke chune time par ek chhota sa yaad.</p></div>
+  <section class="band white">
+    <div class="wrap split rev">
+      <div class="copy">
+        <h2>Mahine ke aakhir mein jod lagane nahi baithna padega</h2>
+        <p>Jo likhte jaate hain, uska hafte, mahine aur saal ka hisab apne aap banta rehta hai: kitni bikri hui, kitni kharid, aur kitna profit bacha. Calendar mein dikh jata hai kis din kitna bika.</p>
+        <p>Mahina khatam hone par PDF banaiye aur WhatsApp par CA ya ghar walon ko bhej dijiye. Poora hisab Excel mein bhi nikal sakte hain.</p>
+      </div>
+      <figure>
+        <div class="phone"><img src="img/screen-hisab.webp" alt="Mahine ka hisab: November ka profit ₹67,580, aur calendar mein har din ki bikri" width="540" height="1082" loading="lazy"></div>
+      </figure>
     </div>
-    <p class="not"><strong>Ye kya nahi hai:</strong> udhaar/khata app, GST bill banane wala app, ya stock ginne wala app. Bikri Book sirf roz ki bikri, kharid aur profit ke liye hai, isliye itna aasaan hai.</p>
   </section>
 
-  <section>
-    <h2>Sawal-jawab</h2>
-    <details open><summary>Paise lagenge?</summary><p>Nahi. Likhna, dekhna, PDF aur Excel sab free hai. Abhi app mein koi ad bhi nahi hai.</p></details>
-    <details><summary>Phone kho jaye to hisab ka kya?</summary><p>Hisab aapke Google account mein safe rehta hai. Naye phone mein usi account se login kijiye, sab wapas aa jayega. Google Drive mein har hafte ek aur copy bhi banti hai.</p></details>
-    <details><summary>Internet ke bina chalega?</summary><p>Haan. Bina internet ke likhiye, internet aate hi apne aap upload ho jayega.</p></details>
-    <details><summary>Udhaar ya khata likh sakte hain?</summary><p>Nahi. Bikri Book udhaar app nahi hai. Ye roz ki bikri, kharid aur profit ke liye hai.</p></details>
-    <details><summary>Kaun si permission maangta hai?</summary><p>Sirf notification ki, aur woh bhi tab jab aap shaam ka reminder chalu karein. Contacts, SMS, location, kuch nahi.</p></details>
-    <details><summary>Mera purana register hai, woh bhi chadha sakta hoon?</summary><p>Haan. Setting mein "Purana hisab jodein" se din-ba-din bhariye, ya Excel/CSV sheet ek saath. Sheet ka namuna app mein hi milta hai.</p></details>
+  <section class="band green">
+    <div class="wrap split">
+      <div class="copy">
+        <h2>Is Diwali pichhli Diwali se zyada bika ya kam?</h2>
+        <p>Tyohaar har saal alag tareekh par padta hai. Isliye Bikri Book Diwali ko pichhli Diwali se milata hai, tareekh se nahi. Aapke state ke tyohaar bhi calendar mein apne aap aa jaate hain.</p>
+        <p>Jis din aapke yahan bazaar lagta hai, us din ki bikri alag dikhti hai. Pata chalta hai ki bazaar se kitna fark padta hai.</p>
+        <p>Baarish, shaadi ka season, mela ya dukan band, aise din calendar par mark kar dijiye. Baad mein yaad rahega ki bikri kam ya zyada kyun thi.</p>
+      </div>
+      <div class="cards">
+        <img src="img/card-festival.webp" alt="Tyohaar ki list: Diwali par ₹18,350, pichhli Diwali se 31% zyada" width="640" height="814" loading="lazy">
+        <img src="img/card-bazaar.webp" alt="Bazaar ke din ki average bikri ₹17,505, baaki din ₹12,446" width="640" height="369" loading="lazy">
+      </div>
+    </div>
   </section>
 
-  <div class="cta">
-    <h2>Aaj raat se likhna shuru kijiye</h2>
-    <p>Ek minute ka kaam, poore saal ka hisab.</p>
-    <a class="play" href="https://play.google.com/store/apps/details?id=com.jhatpatapps.dukanhisab&amp;utm_source=website&amp;utm_campaign=bottom">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0F6B3E" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-9.2c.4-.3.4-.9 0-1.2L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>
-      Google Play se free download
-    </a>
-  </div>
+  <section class="band">
+    <div class="wrap split rev">
+      <div class="copy">
+        <h2>Phone kho jaye to bhi hisab nahi khota</h2>
+        <p>Hisab aapke apne Google account mein save rehta hai. Naya phone liya to usi account se login kijiye, poora hisab wapas aa jata hai. Chahein to har hafte Google Drive mein ek aur copy bhi banti rahegi.</p>
+        <p>Internet na ho tab bhi likhiye, internet aate hi save ho jata hai. Galti se kuch delete ho jaye to 30 din tak wapas la sakte hain.</p>
+      </div>
+      <figure>
+        <div class="phone"><img src="img/screen-safe.webp" alt="Setting mein Google Drive copy: har hafte apne aap banti hai" width="540" height="1082" loading="lazy"></div>
+      </figure>
+    </div>
+  </section>
 
-  <section lang="en">
-    <h2>In English</h2>
-    <p class="lead">Bikri Book is a free daily sales record app for small shops in India. Write the day's sale (cash and UPI separately) and purchases in a minute, and see weekly, monthly and yearly profit, festival-vs-last-year comparisons, market-day averages and a month PDF. It is not a credit (udhaar) ledger, a GST billing app or an inventory app. Works offline; your data stays in your own Google account.</p>
+  <section class="band white">
+    <div class="wrap">
+      <h2>Sawal-jawab</h2>
+      <div class="qa">
+        <div><h3>Paise lagte hain?</h3><p>Nahi. Likhna, dekhna, PDF aur Excel, sab bina paise.</p></div>
+        <div><h3>Udhaar ka hisab bhi rakh sakte hain?</h3><p>Nahi. Bikri Book sirf roz ki bikri, kharid aur profit ke liye hai. Udhaar ke liye alag app rakhiye.</p></div>
+        <div><h3>Mera purana register hai. Woh bhi daal sakte hain?</h3><p>Haan. Setting mein "Purana hisab jodein" se ek-ek din bhariye, ya Excel sheet se saari purani bikri ek saath.</p></div>
+        <div><h3>Kaun si permission maangta hai?</h3><p>Sirf notification ki, woh bhi jab aap reminder chalu karein. Contacts, SMS ya location nahi.</p></div>
+        <div><h3>Koi dikkat ho to?</h3><p>Seedha email kijiye: jhatpatapps.dev@gmail.com. Bikri Book Jhatpat Apps banata hai.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band green closing">
+    <div class="wrap">
+      <h2>Aaj raat ki bikri se shuru kijiye</h2>
+      <p>Pehli bikri likhne mein ek minute lagta hai.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.jhatpatapps.dukanhisab&amp;utm_source=website&amp;utm_campaign=bottom">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0F6B3E" d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-9.2c.4-.3.4-.9 0-1.2L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>
+        Play Store se download kijiye
+      </a>
+    </div>
+  </section>
+
+  <section class="wrap english" lang="en">
+    <p>In English: Bikri Book is a daily sales register for small shops in India. Write each day's cash and UPI sales and your purchases, and the app adds up weekly, monthly and yearly profit, compares each festival with last year's, and makes a month-end PDF you can share on WhatsApp.</p>
   </section>
 
 </main>
 
 <footer class="wrap">
-  <p><a href="privacy.html">Privacy policy</a> · <a href="delete.html">Delete your data</a> · Contact: jhatpatapps.dev@gmail.com</p>
-  <p>Bikri Book (pehle "Dukan Hisab") · Jhatpat Apps</p>
+  <p><a href="privacy.html">Privacy policy</a> · <a href="delete.html">Delete your data</a> · jhatpatapps.dev@gmail.com</p>
+  <p>Bikri Book (pehle Dukan Hisab) · Jhatpat Apps</p>
 </footer>
 
 </body>
